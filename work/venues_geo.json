@@ -3,10 +3,15 @@
 51.4658,
 -2.5696
 ],
+"After Dark Bristol": null,
 "All Saints, Clifton": null,
 "Artist Residence Bristol": null,
 "Artist in Residence": null,
 "Ashton Court Mansion": null,
+"Bar 57": [
+51.4408,
+-2.604
+],
 "Beehive Centre": [
 51.4632,
 -2.5508
@@ -18,6 +23,7 @@
 ],
 "Bridge Farm Bristol": null,
 "Bridge Farm Community": null,
+"Bristol Beer Factory - Tap Room": null,
 "Bristol Megascreen": [
 51.4511,
 -2.5988
@@ -30,6 +36,10 @@
 ],
 "Clubhaus Harbourside": null,
 "Coexist Kitchen": null,
+"Collector Cave": [
+51.4681,
+-2.5917
+],
 "Commune Cafe": null,
 "Coppa Club Clifton": null,
 "Cotham Parish Church": null,
@@ -55,20 +65,33 @@
 51.4416,
 -2.6011
 ],
+"Estate of the Arts": null,
+"Fishpond Old Library": null,
+"Fizzy Collective": [
+51.4589,
+-2.556
+],
 "Flourish at Glenavon Farm": null,
 "Four Aces Hovercraft Club": null,
+"Fresh Dance Arts Studio": null,
 "Friends of Eastville Park Community Hub": null,
 "Future temple": null,
+"Gasworks Studio": [
+51.4738,
+-2.5703
+],
 "Good Chemistry Taproom": null,
 "HOURS": [
 51.4571,
 -2.5966
 ],
+"Hanleys": null,
 "Hen and chicken": null,
 "Hoard Dungeons": null,
 "Holy Trinity Church Hotwells": null,
 "Independence Sports Bar-Ashton Gate Stadium": null,
 "John Sebastian Light Ship": null,
+"K.J Hanley's": null,
 "King William Ale House - King Street, Bristol": [
 51.4516,
 -2.5948
@@ -76,15 +99,21 @@
 "LHG Brewpub": null,
 "La Cubana": null,
 "Left Handed Giant St Philips Brewery & Tap Room": null,
+"Leigh Woods": [
+51.4621,
+-2.6392
+],
 "Life 2020 The Carriageworks": null,
 "Life2020": null,
 "Living Room": null,
 "Lockleaze Sports Centre": null,
+"Lost and Grounded Brewers Taproom": null,
 "Lousiana": null,
 "Made at Nest, North Street": [
 51.4414,
 -2.6026
 ],
+"Mudworks Pottery": null,
 "No12 Easton": null,
 "On The Hill": null,
 "Peggy’s Coffee and Brunch - North St": null,
@@ -94,6 +123,7 @@
 51.4623,
 -2.5652
 ],
+"Pump House, Hot Wells": null,
 "Red Lion, BS5": [
 51.4616,
 -2.5547
@@ -102,6 +132,7 @@
 "Renatos Bristol": null,
 "Replay Board Game Cafe": null,
 "Replay Bristol Board Game Cafe": null,
+"Rerun Community Doodle & Cute Dance Vinyl Session": null,
 "Ruby Lilly Dance Company Studio": null,
 "Science Creates Old Market": null,
 "Secret Location": null,
@@ -137,6 +168,7 @@
 ],
 "The Armadillo (Yate)": null,
 "The Avon Centre": null,
+"The Avon Centre (Forest Space)": null,
 "The Bell Inn": null,
 "The Bristol Theosophiocal Lodge": null,
 "The Cenotaph & New Cut Coffee": null,
@@ -146,6 +178,10 @@
 -2.6003
 ],
 "The Dark Horse": null,
+"The Elmers Arms": [
+51.4561,
+-2.5809
+],
 "The Famous Royal Navy Volunteer": [
 51.4516,
 -2.5946
@@ -170,6 +206,10 @@
 "The Lansdown": [
 51.4545,
 -2.6137
+],
+"The Lion, Cliftonwood": [
+51.4504,
+-2.6131
 ],
 "The MAZI Project Community Kitchen": null,
 "The Malcolm X Community Centre": null,
@@ -203,10 +243,12 @@
 51.4436,
 -2.5921
 ],
+"Windmill Hill City Farm Cafe": null,
 "Windmill Hill Community Centre": [
 51.4397,
 -2.5914
 ],
 "Wiper and True Taproom": null,
-"Wiper and True, The Barrel Store, St Werburghs": null
+"Wiper and True, The Barrel Store, St Werburghs": null,
+"Zerodegrees Microbrewery Restaurant - Bristol": null
 }
