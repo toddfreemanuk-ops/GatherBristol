@@ -12,10 +12,6 @@
 "HTTP Error 404: Not Found"
 ],
 [
-"https://www.headfirstbristol.co.uk/whats-on/all-saints-clifton",
-"HTTP Error 404: Not Found"
-],
-[
 "https://www.headfirstbristol.co.uk/whats-on/artist-in-residence",
 "HTTP Error 404: Not Found"
 ],
@@ -73,6 +69,10 @@
 ],
 [
 "https://www.headfirstbristol.co.uk/whats-on/bristol-spiegeltent",
+"HTTP Error 404: Not Found"
+],
+[
+"https://www.headfirstbristol.co.uk/whats-on/cabot-cruising-club",
 "HTTP Error 404: Not Found"
 ],
 [
@@ -164,7 +164,15 @@
 "HTTP Error 404: Not Found"
 ],
 [
+"https://www.headfirstbristol.co.uk/whats-on/good-chemistry-taproom",
+"HTTP Error 404: Not Found"
+],
+[
 "https://www.headfirstbristol.co.uk/whats-on/hanham-community-centre-118-124-high-st-hanham-bristol-bs15-3ej",
+"HTTP Error 404: Not Found"
+],
+[
+"https://www.headfirstbristol.co.uk/whats-on/hanley-s",
 "HTTP Error 404: Not Found"
 ],
 [
@@ -240,6 +248,10 @@
 "HTTP Error 404: Not Found"
 ],
 [
+"https://www.headfirstbristol.co.uk/whats-on/peggy-s-coffee-and-brunch-north-st",
+"HTTP Error 404: Not Found"
+],
+[
 "https://www.headfirstbristol.co.uk/whats-on/peggy-s-coffee-and-cake-gloucester-rd",
 "HTTP Error 404: Not Found"
 ],
@@ -264,19 +276,7 @@
 "HTTP Error 404: Not Found"
 ],
 [
-"https://www.headfirstbristol.co.uk/whats-on/replay-board-game-cafe",
-"HTTP Error 404: Not Found"
-],
-[
-"https://www.headfirstbristol.co.uk/whats-on/rerun-community-doodle-cute-dance-vinyl-session",
-"HTTP Error 404: Not Found"
-],
-[
 "https://www.headfirstbristol.co.uk/whats-on/ruby-lilly-dance-company-studio",
-"HTTP Error 404: Not Found"
-],
-[
-"https://www.headfirstbristol.co.uk/whats-on/science-creates-old-market",
 "HTTP Error 404: Not Found"
 ],
 [
@@ -324,7 +324,19 @@
 "HTTP Error 404: Not Found"
 ],
 [
+"https://www.headfirstbristol.co.uk/whats-on/st-werburghs-primary",
+"HTTP Error 404: Not Found"
+],
+[
 "https://www.headfirstbristol.co.uk/whats-on/steam-stokes-croft-106-stokes-croft-st-paul-s-bristol-bs1-3ru",
+"HTTP Error 404: Not Found"
+],
+[
+"https://www.headfirstbristol.co.uk/whats-on/stokes-croft",
+"HTTP Error 404: Not Found"
+],
+[
+"https://www.headfirstbristol.co.uk/whats-on/sundial-kitchen-1-william-st-totterdown-bristol-bs3-4tu",
 "HTTP Error 404: Not Found"
 ],
 [
@@ -384,10 +396,6 @@
 "HTTP Error 404: Not Found"
 ],
 [
-"https://www.headfirstbristol.co.uk/whats-on/the-greenbank-easton",
-"HTTP Error 404: Not Found"
-],
-[
 "https://www.headfirstbristol.co.uk/whats-on/the-greenbank-pub-57-belle-vue-rd-easton-bristol-bs5-6dp",
 "HTTP Error 404: Not Found"
 ],
@@ -400,7 +408,7 @@
 "HTTP Error 404: Not Found"
 ],
 [
-"https://www.headfirstbristol.co.uk/whats-on/the-hideout-bedminster-bs3-4na",
+"https://www.headfirstbristol.co.uk/whats-on/the-harbour-totterdown",
 "HTTP Error 404: Not Found"
 ],
 [
@@ -464,14 +472,6 @@
 "HTTP Error 404: Not Found"
 ],
 [
-"https://www.headfirstbristol.co.uk/whats-on/tinto-lounge",
-"HTTP Error 404: Not Found"
-],
-[
-"https://www.headfirstbristol.co.uk/whats-on/toto-s-by-the-river",
-"HTTP Error 404: Not Found"
-],
-[
 "https://www.headfirstbristol.co.uk/whats-on/trinity-henleaze-urc-church",
 "HTTP Error 404: Not Found"
 ],
@@ -505,6 +505,10 @@
 ],
 [
 "https://www.headfirstbristol.co.uk/whats-on/wiper-and-true-the-barrel-store-st-werburghs",
+"HTTP Error 404: Not Found"
+],
+[
+"https://www.headfirstbristol.co.uk/whats-on/zerodegrees-bristol",
 "HTTP Error 404: Not Found"
 ],
 [
