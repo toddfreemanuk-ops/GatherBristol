@@ -1,4 +1,5 @@
 {
+"98 club": null,
 "Afghan Tasty Corner": [
 51.4658,
 -2.5696
@@ -142,6 +143,10 @@
 "Secret Location": null,
 "Secret Venue": null,
 "Sidney and Eden": null,
+"Sparks Bristol": [
+51.4578,
+-2.5909
+],
 "Spirited Bristol": null,
 "Sportsmans": [
 51.4556,
@@ -156,12 +161,17 @@
 ],
 "St Anne’s church, Eastville": null,
 "St George Bowls & Social Club": null,
+"St George Bowls and Social Club": [
+51.4614,
+-2.5492
+],
 "St George Community Centre": [
 51.4598,
 -2.5488
 ],
 "St John On The Wall": null,
 "St Matthew's, Kingsdown": null,
+"St Werburghs Primary School": null,
 "St.George, BS5": null,
 "Stokes Croft": null,
 "Sundial Kitchen, Totterdown": [
@@ -235,6 +245,7 @@
 51.4753,
 -2.5904
 ],
+"The Pet Smiths- Pet Cafe": null,
 "The Phoenix": [
 51.4585,
 -2.5831
