@@ -1,4 +1,11 @@
 {
+"https://www.headfirstbristol.co.uk/whats-on/98-club/fri-11-dec-afro-caribbean-winter-party-bristol--168290": [
+"dancehall",
+"tropical",
+"r&b",
+"amapiano",
+"afrobeats"
+],
 "https://www.headfirstbristol.co.uk/whats-on/98-club/thu-31-dec-afro-caribbean-new-year-s-eve-party-168292": [
 "dancehall",
 "tropical",
@@ -38,17 +45,30 @@
 "techno",
 "tech house"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/arc-bar-broad-street/sat-12-dec-universal-magnetic-166862": [
+"electronic",
+"experimental",
+"jazz",
+"jazz funk",
+"soul"
+],
 "https://www.headfirstbristol.co.uk/whats-on/arnolfini/sat-19-dec-cinema-sketch-christmas-special-165301": [
 "workshops & classes",
 "film",
 "life drawing"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/artist-residence-bristol/mon-7-dec-purdie-life-drawing-162653": [
+"https://www.headfirstbristol.co.uk/whats-on/artist-residence-bristol/fri-11-dec-collector-cave-b-y-o-v-167072": [
+"ambient",
+"funk",
+"jazz funk",
+"old school hip hop",
+"jam session"
+],
+"https://www.headfirstbristol.co.uk/whats-on/artist-residence-bristol/sun-13-dec-christmas-market-167915": [
+"food & drink",
 "workshops & classes",
-"talks",
-"exhibition",
-"lgbtq+",
-"life drawing"
+"exhibition-opening",
+"lgbtq+"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/ashton-court-mansion/sat-19-dec-beehive-retro-christmas-theme-day-party-165859": [
 "psychedelic rock",
@@ -63,6 +83,9 @@
 "funk",
 "soul",
 "tech house"
+],
+"https://www.headfirstbristol.co.uk/whats-on/base-social-centre/sun-13-dec-pola-roupa-state-against-commune--166600": [
+"talks"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/basement-45/fri-11-dec-in-house-167738": [
 "bassline",
@@ -119,6 +142,10 @@
 "film",
 "lgbtq+"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/bristol-museum-art-gallery/sun-13-dec-polyamory-social-group-family-kid-friendly-social-166194": [
+"family",
+"lgbtq+"
+],
 "https://www.headfirstbristol.co.uk/whats-on/cafe-kino/mon-14-dec-clay-mirror-charms-167311": [
 "workshops & classes",
 "lgbtq+"
@@ -152,17 +179,8 @@
 "post-punk",
 "noise"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/cafe-kino/sun-6-dec-cafe-kino-art-fair--166833": [
-"art rock",
-"workshops & classes",
-"exhibition"
-],
-"https://www.headfirstbristol.co.uk/whats-on/cafe-kino/sun-6-dec-girls-night-open-mic-166878": [
-"comedy",
-"spoken word",
-"film",
-"open mic",
-"stand-up comedy"
+"https://www.headfirstbristol.co.uk/whats-on/cafe-kino/sun-20-dec-crochet-workshop-scrunchies-fundraiser-for-walaa-s-family-in-gaza-167722": [
+"workshops & classes"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/cafe-kino/thu-10-dec-listerine-france-scab-bozos-hag-reflex-166141": [
 "post-punk",
@@ -191,6 +209,21 @@
 "rap",
 "soul",
 "r&b"
+],
+"https://www.headfirstbristol.co.uk/whats-on/carouse-wines/sun-13-dec-sunday-sessions-at-carouse-willy-andrews-iris-farrer-167249": [
+"bluegrass",
+"country",
+"folk",
+"indie folk"
+],
+"https://www.headfirstbristol.co.uk/whats-on/centrespace-studios/sun-13-dec-centrespace-christmas-market-166636": [
+"exhibition-opening",
+"exhibition"
+],
+"https://www.headfirstbristol.co.uk/whats-on/christmas-wreath-workshop-with-edward-allen-flowers/sat-12-dec-christmas-wreath-workshop-with-edward-allen-flowers-167891": [
+"workshops & classes",
+"talks",
+"lgbtq+"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/cider-box/sat-19-dec-intel-166946": [
 "breakbeat",
@@ -358,6 +391,13 @@
 "https://www.headfirstbristol.co.uk/whats-on/east-bristol-books/wed-9-dec-pete-w-sutton-the-certainty-of-dust-with-chrissey-harrison-163277": [
 "talks"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/easton-community-centre/sat-12-dec-dancehall-women-s-night-167570": [
+"dancehall",
+"alternative r&b",
+"reggae",
+"soul",
+"r&b"
+],
 "https://www.headfirstbristol.co.uk/whats-on/eastville-club/thu-31-dec-bristol-northern-soul-club-nye-bash-166132": [
 "funk",
 "northern soul",
@@ -426,6 +466,16 @@
 "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-14-dec-fawlkes-164064": [
 "alternative pop",
 "grunge"
+],
+"https://www.headfirstbristol.co.uk/whats-on/exchange/mon-18-jan-caleb-caudle-163656": [
+"country",
+"folk"
+],
+"https://www.headfirstbristol.co.uk/whats-on/exchange/mon-18-jan-doom-over-bristol-167056": [
+"alternative metal",
+"doom metal",
+"sludge metal",
+"metal"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/exchange/mon-21-dec-get-the-blessing-167186": [
 "jazz",
@@ -526,13 +576,6 @@
 "punk",
 "thrash metal",
 "metal"
-],
-"https://www.headfirstbristol.co.uk/whats-on/exchange/sun-6-dec-restraining-order-158596": [
-"punk",
-"hardcore-punk"
-],
-"https://www.headfirstbristol.co.uk/whats-on/exchange/sun-6-dec-the-hara-155734": [
-"rock"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-10-dec-ethan-regan-155824": [
 "folk",
@@ -681,6 +724,15 @@
 "festival",
 "stand-up comedy"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/gaffe-comedy-club/mon-18-jan-blue-monday-comedy-night-168079": [
+"comedy",
+"festival",
+"stand-up comedy"
+],
+"https://www.headfirstbristol.co.uk/whats-on/gaffe-comedy-club/mon-18-jan-chloe-petts-wip-167808": [
+"comedy",
+"stand-up comedy"
+],
 "https://www.headfirstbristol.co.uk/whats-on/gaffe-comedy-club/sat-16-jan-ali-woods-work-in-progress-167980": [
 "comedy",
 "festival",
@@ -800,6 +852,9 @@
 "comedy",
 "theatre"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/home-to-joy/sun-13-dec-make-a-christmas-wreath-167188": [
+"workshops & classes"
+],
 "https://www.headfirstbristol.co.uk/whats-on/hours/wed-9-dec-our-power-their-profits-organising-against-the-ai-boom-166901": [
 "workshops & classes",
 "talks"
@@ -876,6 +931,13 @@
 "world",
 "gnawa"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/jam-jar/sat-2-jan-la-bomba-s-alternative-nye-167998": [
+"disco",
+"afrobeat",
+"cumbia",
+"funk",
+"latin jazz"
+],
 "https://www.headfirstbristol.co.uk/whats-on/jam-jar/sun-13-dec-kima-moon-blood-red-love-single-release-party-165050": [
 "experimental rock",
 "glam rock",
@@ -931,7 +993,7 @@
 "psychedelic rock",
 "shoegaze"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/kit-form/sat-9-jan-morefire-soundsystem-guests-167878": [
+"https://www.headfirstbristol.co.uk/whats-on/kit-form/sat-9-jan-morefire-soundsystem-roots-hi-tek-andy-scholes-gaffa-oscat-nordic-roo-167878": [
 "dub",
 "reggae",
 "roots reggae"
@@ -947,6 +1009,11 @@
 "lgbtq+",
 "lgbtq+",
 "lgbtq+"
+],
+"https://www.headfirstbristol.co.uk/whats-on/la-cubana/sat-12-dec-zubieta-and-the-suaves-la-cubana-christmas-sessions-166514": [
+"bossa nova",
+"latin jazz",
+"food & drink"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/lakota/fri-11-dec-descendant-x-rms-x-subliminal-present-2hot2play-164629": [
 "bassline",
@@ -980,13 +1047,6 @@
 "reggae",
 "roots reggae"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/lakota/sun-6-dec-climax-clique-165143": [
-"disco",
-"talks",
-"lgbtq+",
-"tech house",
-"afrobeats"
-],
 "https://www.headfirstbristol.co.uk/whats-on/lakota/thu-31-dec-lakota-new-year-s-eve-2026-165112": [
 "drum and bass",
 "house",
@@ -998,6 +1058,13 @@
 "drum and bass",
 "house",
 "uk garage"
+],
+"https://www.headfirstbristol.co.uk/whats-on/leigh-woods/sat-12-dec-wild-food-fungi-forage-experience-wild-japanese-udon-noodles-166996": [
+"experimental",
+"traditional folk",
+"workshops & classes",
+"talks",
+"lgbtq+"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/leigh-woods/sat-12-dec-winter-folk-on-foot-167775": [
 "folk"
@@ -1025,6 +1092,10 @@
 "experimental",
 "folk",
 "world",
+"workshops & classes"
+],
+"https://www.headfirstbristol.co.uk/whats-on/letoile-studio/tue-15-dec-imprints-of-the-midwinter-forest-botanical-card-printing-168294": [
+"folk",
 "workshops & classes"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/lhg-brewpub/thu-31-dec-nye-at-lhg-brewpub-midnight-in-bristol-165832": [
@@ -1096,11 +1167,11 @@
 "uk garage"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/loco-klub/sat-19-dec-headset-s-gay-garage-xmas-1-800-girls-166516": [
-"future garage",
 "chicago house",
 "speed garage",
 "uk garage",
-"lgbtq+"
+"lgbtq+",
+"drag"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/loco-klub/sat-9-jan-ravenaissance-happy-bardcore-165526": [
 "happy hardcore",
@@ -1322,17 +1393,19 @@
 "comedy",
 "theatre"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/prsc/sun-6-dec-strange-region-x-tenement-press-an-evening-of-poetry-166320": [
-"experimental",
-"spoken word",
-"poetry"
-],
 "https://www.headfirstbristol.co.uk/whats-on/queens-head-easton/thu-31-dec-nye-discotheque-at-the-end-of-the-year-niverse--166329": [
 "breakbeat",
 "disco",
 "house",
 "jungle",
 "techno"
+],
+"https://www.headfirstbristol.co.uk/whats-on/red-lion-bs5/fri-11-dec-slamboree-friends-christmas-party-with-tianna-franxx-168199": [
+"drum and bass",
+"funk",
+"hip hop",
+"jungle",
+"soul"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/redcatch-community-garden-redcatch-park-knowle-bristol-bs4-2rd-2pm/sun-20-dec-kid-carpet-the-noisy-animals-jack-and-the-beanstalk-sort-of--164703": [
 "comedy",
@@ -1346,6 +1419,12 @@
 "pop"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/replay-board-game-cafe/thu-17-dec-robin-needle-felting-166172": [
+"workshops & classes"
+],
+"https://www.headfirstbristol.co.uk/whats-on/replay-bristol-board-game-caf-montpelier-bristol-bs6-5rb/fri-11-dec-christmas-drinks-quiz-night-167085": [
+"quiz"
+],
+"https://www.headfirstbristol.co.uk/whats-on/saint-paul-s-learning-centre/sun-13-dec-placard-making-workshop-for-international-migrants-day-167843": [
 "workshops & classes"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/sawmills/fri-11-dec-kanine-reflections-tour-bristol-162870": [
@@ -1392,6 +1471,9 @@
 "workshops & classes",
 "theatre"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/st-anne-s-boardmill-club/fri-11-dec-benidorm-theme-nights-164032": [
+"cabaret"
+],
 "https://www.headfirstbristol.co.uk/whats-on/st-anne-s-church-eastville/fri-11-dec-urban-folk-quartet-greenbank-folk-club-152291": [
 "folk",
 "funk",
@@ -1408,6 +1490,9 @@
 "food & drink",
 "family",
 "talks"
+],
+"https://www.headfirstbristol.co.uk/whats-on/st-anne-s-house-bs4-4ab/sun-13-dec-living-room-listening-sessions-168128": [
+"workshops & classes"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/st-george-bowls-and-social-club/wed-16-dec-an-evening-in-the-park-with-hibiscus-168247": [
 "folk",
@@ -1488,12 +1573,6 @@
 "r&b",
 "bassline house",
 "afrobeats"
-],
-"https://www.headfirstbristol.co.uk/whats-on/strange-brew/sun-6-dec-cloutbait-2-artists-market-evening-gig-disengage-evo-ethel-more-166469": [
-"experimental",
-"industrial",
-"post-hardcore",
-"punk"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/strange-brew/thu-10-dec-fenne-lily-support-tbc-160209": [
 "folk",
@@ -1606,6 +1685,9 @@
 "rock",
 "lgbtq+"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/the-bell/wed-16-dec-christmas-pub-quiz--168228": [
+"quiz"
+],
 "https://www.headfirstbristol.co.uk/whats-on/the-black-swan/thu-31-dec-bass-monkeyz-1st-birthday-new-years-raverloution-167199": [
 "acid house",
 "drum and bass",
@@ -1696,15 +1778,6 @@
 "indie folk",
 "psych"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-6-dec-roast-folk-gin-bride-164698": [
-"folk",
-"indie folk",
-"indie pop",
-"pop"
-],
-"https://www.headfirstbristol.co.uk/whats-on/the-canteen/sun-6-dec-slow-fashion-social-upcycled-ornaments-166361": [
-"workshops & classes"
-],
 "https://www.headfirstbristol.co.uk/whats-on/the-canteen/thu-10-dec-jazz-funk-soul-society-165997": [
 "disco",
 "funk",
@@ -1735,6 +1808,13 @@
 ],
 "https://www.headfirstbristol.co.uk/whats-on/the-canteen/wed-9-dec-eli-jitsuto-organ-quartet-163722": [
 "world"
+],
+"https://www.headfirstbristol.co.uk/whats-on/the-cock-tail/sat-19-dec-hotwash-rinse-mas-party-168074": [
+"drum and bass",
+"hardcore techno",
+"jungle",
+"uk garage",
+"140"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/the-croft/fri-11-dec-block-safiye-paradisco-gotsome-thrilogy-166764": [
 "house"
@@ -1967,10 +2047,19 @@
 "https://www.headfirstbristol.co.uk/whats-on/the-cube/mon-14-dec-relaxed-daytime-cinema-you-can-see-everything-166203": [
 "film"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/the-cube/mon-28-dec-crumb-7pm-18--168313": [
+"film"
+],
+"https://www.headfirstbristol.co.uk/whats-on/the-cube/mon-28-dec-the-squid-and-the-whale-5pm-15--168312": [
+"film"
+],
+"https://www.headfirstbristol.co.uk/whats-on/the-cube/mon-28-dec-time-of-the-gypsies-2pm-15--168311": [
+"film"
+],
 "https://www.headfirstbristol.co.uk/whats-on/the-cube/sat-19-dec-kid-carpet-the-noisy-animals-jack-the-beanstalk-163333": [
 "theatre"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/the-cube/sun-6-dec-wildwood-6pm-12a--167235": [
+"https://www.headfirstbristol.co.uk/whats-on/the-cube/sun-27-dec-the-long-day-closes-5pm-12--168310": [
 "film"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/the-cube/thu-10-dec-the-blacksmith-at-the-bridge-of-bones-166512": [
@@ -1982,6 +2071,16 @@
 "workshops & classes",
 "talks",
 "quiz"
+],
+"https://www.headfirstbristol.co.uk/whats-on/the-cube/tue-29-dec-chinese-roulette-7pm-15--168289": [
+"film"
+],
+"https://www.headfirstbristol.co.uk/whats-on/the-cube/tue-29-dec-stories-we-tell-5pm-12a--168314": [
+"film"
+],
+"https://www.headfirstbristol.co.uk/whats-on/the-cube/wed-30-dec-yi-yi-a-one-and-a-two-2pm-15--167991": [
+"new wave",
+"film"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/the-cube/wed-9-dec-the-snow-woman-kaidan-yukijor-1968-4k-restoration--167123": [
 "film"
@@ -2058,12 +2157,6 @@
 "https://www.headfirstbristol.co.uk/whats-on/the-fleece/sun-20-dec-stu-gullick-s-christmas-band-the-beatles-again-159765": [
 "tribute acts"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/the-fleece/sun-6-dec-the-wurzels-xmas-show-159785": [
-"classic rock",
-"country",
-"folk",
-"hip hop"
-],
 "https://www.headfirstbristol.co.uk/whats-on/the-fleece/thu-10-dec-stone-foundation-159764": [
 "alternative rock",
 "indie rock",
@@ -2115,9 +2208,6 @@
 "https://www.headfirstbristol.co.uk/whats-on/the-folk-house/sun-13-dec-a-christmas-carol-156013": [
 "spoken word",
 "theatre"
-],
-"https://www.headfirstbristol.co.uk/whats-on/the-folk-house/sun-6-dec-janice-burns-jon-doran-164365": [
-"traditional folk"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/the-folk-house/wed-16-dec-the-christie-griffin-duo-163992": [
 "blues",
@@ -2234,13 +2324,6 @@
 "https://www.headfirstbristol.co.uk/whats-on/the-island/sat-19-dec-parallels-recent-paintings-by-sam-smyth-167881": [
 "exhibition"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/the-island/sun-6-dec-swdt-s-2026-nutcracker-family-fundraiser-dance-workshop-167225": [
-"world",
-"pop",
-"workshops & classes",
-"family",
-"classical"
-],
 "https://www.headfirstbristol.co.uk/whats-on/the-island/thu-10-dec-atc-dis-fig-cold-light-harrga-164711": [
 "dub",
 "electronic",
@@ -2270,6 +2353,9 @@
 "pop punk",
 "rock",
 "metal"
+],
+"https://www.headfirstbristol.co.uk/whats-on/the-lansdown/sun-13-dec-big-fat-quiz-of-the-year-167537": [
+"quiz"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/the-lansdown/wed-16-dec-the-muppets-christmas-carol-1992-u-7-00pm-165099": [
 "soundtrack",
@@ -2473,14 +2559,6 @@
 "cabaret",
 "circus"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/the-mount-without/sun-6-dec-the-crick-crack-club-christmas-carols-show--166004": [
-"comedy",
-"theatre"
-],
-"https://www.headfirstbristol.co.uk/whats-on/the-mount-without/sun-6-dec-the-crick-crack-club-christmas-carols-show-for-families--166002": [
-"family",
-"theatre"
-],
 "https://www.headfirstbristol.co.uk/whats-on/the-mount-without/tue-15-dec-xmas-on-the-mount-165582": [
 "folk",
 "comedy",
@@ -2516,13 +2594,7 @@
 "lgbtq+",
 "experimental pop"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/the-old-england-pub/sun-6-dec-kyber-drop-at-the-boozer-167535": [
-"dub",
-"jungle",
-"reggae",
-"ska"
-],
-"https://www.headfirstbristol.co.uk/whats-on/the-old-england-pub/thu-10-dec-bangers-mash-free-entry-d-b-bashment-bassline-mc-open-mic-167736": [
+"https://www.headfirstbristol.co.uk/whats-on/the-old-england-pub/thu-10-dec-bangers-mash-free-entry-d-b-bashment-moved-to-fri-night-until-12-167736": [
 "dancehall",
 "drum and bass",
 "jungle",
@@ -2568,6 +2640,18 @@
 "progressive house",
 "tech house"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/the-red-lion-bs5/sat-12-dec-undo-sessions-residents-xmas-party-167773": [
+"drum and bass",
+"jungle",
+"breakbeat",
+"techno",
+"footwork"
+],
+"https://www.headfirstbristol.co.uk/whats-on/the-robin-hood/mon-18-jan-mel-owen-melodrama-167985": [
+"comedy",
+"festival",
+"stand-up comedy"
+],
 "https://www.headfirstbristol.co.uk/whats-on/the-robin-hood/sat-16-jan-andy-field-work-in-progress-167981": [
 "comedy",
 "festival",
@@ -2595,6 +2679,17 @@
 "comedy",
 "stand-up comedy"
 ],
+"https://www.headfirstbristol.co.uk/whats-on/the-royal-navy-volunteer/mon-18-jan-rachel-fairburn-work-in-progress-167809": [
+"comedy",
+"stand-up comedy"
+],
+"https://www.headfirstbristol.co.uk/whats-on/the-space-keynsham-bs31-1ha/sun-13-dec-christmas-showcase-166156": [
+"big band",
+"contemporary jazz",
+"jazz",
+"jazz funk",
+"world"
+],
 "https://www.headfirstbristol.co.uk/whats-on/the-spotted-cow/thu-31-dec-sourdough-disco-n-y-e-party-167195": [
 "disco",
 "house",
@@ -2608,6 +2703,13 @@
 "https://www.headfirstbristol.co.uk/whats-on/the-stag-and-hounds/thu-17-dec-ep-2-2027-calendars-167972": [
 "workshops & classes",
 "lgbtq+"
+],
+"https://www.headfirstbristol.co.uk/whats-on/the-sugar-loaf/fri-11-dec-12-feet-under-168302": [
+"abstract hip hop",
+"alternative hip hop",
+"hip hop",
+"old school hip hop",
+"underground hip hop"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/the-thunderbolt/fri-11-dec-still-the-smiths-156745": [
 "alternative rock",
@@ -2670,11 +2772,6 @@
 "https://www.headfirstbristol.co.uk/whats-on/the-trinity-centre/sun-13-dec-festus-market-166768": [
 "food & drink"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/the-trinity-centre/sun-6-dec-curious-bazaar-164160": [
-"world",
-"festival",
-"lgbtq+"
-],
 "https://www.headfirstbristol.co.uk/whats-on/the-trinity-centre/thu-10-dec-joe-yorke-album-launch-162313": [
 "dub",
 "reggae",
@@ -2698,13 +2795,6 @@
 "spoken word",
 "talks",
 "lgbtq+",
-"theatre"
-],
-"https://www.headfirstbristol.co.uk/whats-on/the-wardrobe-theatre/sun-6-dec-the-lost-cabaret-166914": [
-"experimental",
-"cabaret",
-"comedy",
-"circus",
 "theatre"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/the-white-bear/fri-11-dec-buffoon-comedy-162098": [
@@ -2756,11 +2846,6 @@
 "house",
 "lgbtq+"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/trinity-henleaze-urc-church/mon-7-dec-life-drawing-class-henleaze-167669": [
-"workshops & classes",
-"life drawing",
-"classical"
-],
 "https://www.headfirstbristol.co.uk/whats-on/unit8/sat-19-dec-make-wild-the-exhibition-167007": [
 "workshops & classes"
 ],
@@ -2775,14 +2860,6 @@
 "workshops & classes",
 "lgbtq+"
 ],
-"https://www.headfirstbristol.co.uk/whats-on/watershed/sun-6-dec-chronicles-from-the-siege-165395": [
-"festival",
-"film"
-],
-"https://www.headfirstbristol.co.uk/whats-on/watershed/sun-6-dec-revolutionaries-never-die-165394": [
-"festival",
-"film"
-],
 "https://www.headfirstbristol.co.uk/whats-on/watershed/wed-16-dec-infilm-winter-premiere-2026--168093": [
 "exhibition",
 "film"
@@ -2790,6 +2867,13 @@
 "https://www.headfirstbristol.co.uk/whats-on/westbury-wildlife-park/thu-7-jan-yoga-foundations-body-breath-mind-167271": [
 "workshops & classes",
 "yoga"
+],
+"https://www.headfirstbristol.co.uk/whats-on/wild-goose-space/fri-11-dec-st-werburgh-day-open-meeting-168300": [
+"experimental",
+"circus",
+"food & drink",
+"family",
+"protests & marches"
 ],
 "https://www.headfirstbristol.co.uk/whats-on/windmill-hill-community-centre/tue-5-jan-windmill-hill-life-drawing-166480": [
 "workshops & classes",
