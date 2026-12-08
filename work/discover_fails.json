@@ -48,10 +48,6 @@
 "HTTP Error 404: Not Found"
 ],
 [
-"https://www.headfirstbristol.co.uk/whats-on/bristol-beer-factory-tap-room",
-"HTTP Error 404: Not Found"
-],
-[
 "https://www.headfirstbristol.co.uk/whats-on/bristol-megascreen",
 "HTTP Error 404: Not Found"
 ],
@@ -96,7 +92,15 @@
 "HTTP Error 404: Not Found"
 ],
 [
+"https://www.headfirstbristol.co.uk/whats-on/cotham-parish-church-bristol-bs6-6dr",
+"HTTP Error 404: Not Found"
+],
+[
 "https://www.headfirstbristol.co.uk/whats-on/cotham-parish-church-cotham-road-top-of-st-michael-s-hill-cotham-bristol-bs6-6dr",
+"HTTP Error 404: Not Found"
+],
+[
+"https://www.headfirstbristol.co.uk/whats-on/crane-the-prospect-building",
 "HTTP Error 404: Not Found"
 ],
 [
@@ -117,10 +121,6 @@
 ],
 [
 "https://www.headfirstbristol.co.uk/whats-on/eastville-park",
-"HTTP Error 404: Not Found"
-],
-[
-"https://www.headfirstbristol.co.uk/whats-on/elephant-house",
 "HTTP Error 404: Not Found"
 ],
 [
@@ -176,11 +176,15 @@
 "HTTP Error 404: Not Found"
 ],
 [
-"https://www.headfirstbristol.co.uk/whats-on/lonely-mouth-gloucester-road-bs7-8ts",
+"https://www.headfirstbristol.co.uk/whats-on/lost-and-found",
 "HTTP Error 404: Not Found"
 ],
 [
 "https://www.headfirstbristol.co.uk/whats-on/lousiana",
+"HTTP Error 404: Not Found"
+],
+[
+"https://www.headfirstbristol.co.uk/whats-on/no12-easton",
 "HTTP Error 404: Not Found"
 ],
 [
@@ -232,6 +236,10 @@
 "HTTP Error 404: Not Found"
 ],
 [
+"https://www.headfirstbristol.co.uk/whats-on/springfield-allotments",
+"HTTP Error 404: Not Found"
+],
+[
 "https://www.headfirstbristol.co.uk/whats-on/st-anne-s-boardmill-club",
 "HTTP Error 404: Not Found"
 ],
@@ -249,6 +257,10 @@
 ],
 [
 "https://www.headfirstbristol.co.uk/whats-on/st-anne-s-house-bs4-4ab",
+"HTTP Error 404: Not Found"
+],
+[
+"https://www.headfirstbristol.co.uk/whats-on/st-annes-church-hall-st-leonards-rd-greenbank-bs5-6jn",
 "HTTP Error 404: Not Found"
 ],
 [
@@ -348,10 +360,6 @@
 "HTTP Error 404: Not Found"
 ],
 [
-"https://www.headfirstbristol.co.uk/whats-on/the-greenbank-pub-easton-bristol-bs5-6dp",
-"HTTP Error 404: Not Found"
-],
-[
 "https://www.headfirstbristol.co.uk/whats-on/the-gryphon-bristol",
 "HTTP Error 404: Not Found"
 ],
@@ -408,10 +416,6 @@
 "HTTP Error 404: Not Found"
 ],
 [
-"https://www.headfirstbristol.co.uk/whats-on/the-scrandit",
-"HTTP Error 404: Not Found"
-],
-[
 "https://www.headfirstbristol.co.uk/whats-on/the-space-keynsham-bs31-1ha",
 "HTTP Error 404: Not Found"
 ],
@@ -436,6 +440,10 @@
 "HTTP Error 404: Not Found"
 ],
 [
+"https://www.headfirstbristol.co.uk/whats-on/trinity-henleaze-urc-church",
+"HTTP Error 404: Not Found"
+],
+[
 "https://www.headfirstbristol.co.uk/whats-on/volunteer-tavern",
 "HTTP Error 404: Not Found"
 ],
@@ -457,10 +465,6 @@
 ],
 [
 "https://www.headfirstbristol.co.uk/whats-on/zerodegrees-bristol",
-"HTTP Error 404: Not Found"
-],
-[
-"https://www.headfirstbristol.co.uk/whats-on/zerodegrees-microbrewery-restaurant-bristol",
 "HTTP Error 404: Not Found"
 ]
 ]
