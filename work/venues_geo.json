@@ -8,6 +8,10 @@
 "After Dark Nightclub": null,
 "All Saints, Clifton": null,
 "Arc Bar , Broad street": null,
+"Arnolfini CAFE/ BAR": [
+51.4492,
+-2.5975
+],
 "Artist Residence Bristol": null,
 "Artist in Residence": null,
 "Artist residence": null,
@@ -20,6 +24,7 @@
 51.4408,
 -2.604
 ],
+"Barclays": null,
 "Beehive Centre": [
 51.4632,
 -2.5508
@@ -55,6 +60,10 @@
 ],
 "Christmas Wreath Workshop with Edward Allen Flowers": null,
 "Clubhaus Harbourside": null,
+"Coach & Horses (Clifton)": [
+51.4697,
+-2.6153
+],
 "Coach and Horses (Old Market)": null,
 "Coexist Kitchen": null,
 "Collector Cave": [
@@ -94,6 +103,7 @@
 -2.556
 ],
 "Flamingos Vintage Bristol": null,
+"Flour House Cafe": null,
 "Flourish at Glenavon Farm": null,
 "Four Aces Hovercraft Club": null,
 "Fresh Dance Arts Studio": null,
@@ -104,6 +114,7 @@
 -2.5703
 ],
 "Good Chemistry Taproom": null,
+"Grain.Grape Brislington": null,
 "Gryphon": [
 51.4556,
 -2.5977
@@ -114,6 +125,7 @@
 ],
 "Hanley's": null,
 "Hanleys": null,
+"Hanleys + Coach & Horses": null,
 "Harriet Tubman room at the Malcolm X Centre": null,
 "Hen and chicken": null,
 "Hoard Dungeons": null,
@@ -148,8 +160,10 @@
 "Mudworks Pottery": null,
 "No12 Easton": null,
 "On The Hill": null,
+"On the Hill Bristol": null,
 "Peggy’s Coffee and Brunch - North St": null,
 "Peggy’s Coffee and Cake - Gloucester Rd": null,
+"People's Republic of Stokes Croft": null,
 "Phoenix Pub": null,
 "Pickle Factory": [
 51.4623,
@@ -208,6 +222,10 @@
 "St Matthew's, Kingsdown": null,
 "St Werburghs Primary School": null,
 "St.George, BS5": null,
+"Star & Garter": [
+51.467,
+-2.5827
+],
 "Stokes Croft": null,
 "Sundial Kitchen, Totterdown": [
 51.4436,
@@ -275,6 +293,7 @@
 51.4504,
 -2.6131
 ],
+"The Luminous Room": null,
 "The MAZI Project Community Kitchen": null,
 "The Malcolm X Community Centre": null,
 "The Mazi Project": null,
@@ -315,6 +334,8 @@
 51.4671,
 -2.565
 ],
+"The fox cafe bar": null,
+"The phoenix pub": null,
 "Tinto lounge": [
 51.483,
 -2.5875
